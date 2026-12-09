@@ -1,0 +1,10 @@
+int missingNumber(int* nums, int numsSize) {
+    int i;
+    int k = numsSize * (numsSize + 1) / 2;
+
+    for (i = 0; i < numsSize; i++) {
+        k -= nums[i];
+    }
+
+    return k;
+}
